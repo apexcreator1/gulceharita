@@ -1,4 +1,4 @@
-# Yapı Harita — Tasarım Sistemi
+# Gülce Harita — Tasarım Sistemi
 
 UI UX Pro Max (`search.py --design-system`, variance 5 · motion 4 · density 4) çıktısı ve projeye uyarlanması.
 

@@ -1,10 +1,10 @@
-# Yapı Harita — Web Sitesi
+# Gülce Harita — Web Sitesi
 
-Harita mühendisliği ve ölçüm hizmetleri veren **Yapı Harita** için tek sayfalık (one-page) tanıtım sitesi.
+Harita mühendisliği ve ölçüm hizmetleri veren **Gülce Harita** için tek sayfalık (one-page) tanıtım sitesi.
 Kurucu: Harita Mühendisi Gülce.
 
-> "Yapı Harita" şu an çalışma adıdır; logo da geçici bir işarettir (üçgen nirengi + hedef artısı).
-> Kesin isim ve logo belli olunca `index.html`, `favicon.svg` ve `logo.svg` güncellenmelidir.
+> Logo geçici bir işarettir (üçgen nirengi + hedef artısı).
+> Kesin logo belli olunca `index.html`, `favicon.svg` ve `logo.svg` güncellenmelidir.
 
 ## Bölümler
 
@@ -25,7 +25,7 @@ Kurucu: Harita Mühendisi Gülce.
 |---|---|
 | Telefon `+90 5XX XXX XX XX` / `tel:+905000000000` | İletişim bölümü ve sağ alttaki arama butonu |
 | WhatsApp numarası `905000000000` | İletişim bölümü + script'teki `CONTACT.whatsapp` |
-| E-posta `info@yapiharita.com` | İletişim bölümü + script'teki `CONTACT.email` |
+| E-posta `info@gulceharita.com` | İletişim bölümü + script'teki `CONTACT.email` |
 | Adres | "Adres bilgisi eklenecek" |
 | Gülce'nin soyadı / fotoğrafı | Hakkımızda bölümü |
 
@@ -46,5 +46,5 @@ Derleme gerekmez; `index.html` dosyasını tarayıcıda açmanız yeterli.
 ## GitHub Pages ile yayın
 
 Repo → **Settings → Pages → Branch: `main` / root** → Save.
-Birkaç dakika sonra site `https://<kullanıcı-adı>.github.io/yapiharita/` adresinde yayında olur.
+Birkaç dakika sonra site `https://<kullanıcı-adı>.github.io/gulceharita/` adresinde yayında olur.
 Kendi alan adınızı (ör. Hostinger'dan) **Custom domain** kısmına ekleyebilirsiniz.
