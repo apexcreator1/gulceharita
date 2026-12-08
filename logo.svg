@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 56" role="img" aria-label="Yapı Harita">
+  <g transform="translate(4 4)">
+    <path d="M24 2 L46 42 H2 Z" fill="none" stroke="#0F172A" stroke-width="3.5" stroke-linejoin="round"/>
+    <circle cx="24" cy="28" r="7" fill="none" stroke="#EA580C" stroke-width="3.5"/>
+    <path d="M24 16v24M12 28h24" stroke="#EA580C" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <text x="62" y="36" font-family="Outfit, 'Work Sans', Arial, sans-serif" font-size="26" font-weight="600" fill="#0F172A" letter-spacing="-0.5">yapı<tspan fill="#C2410C" font-weight="400">harita</tspan></text>
+</svg>

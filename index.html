@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yapı Harita | Harita Mühendisliği ve Ölçüm Hizmetleri</title>
+<meta name="claude:search" content="Tek sayfalık kurumsal web sitesi: bir harita mühendisliği ve ölçüm firmasının hizmetlerini, çalışma sürecini, hakkımızda ve SSS bölümlerini ve teklif formunu gösterir. Lacivert zemin üzerinde topografik eş yükselti eğrileri ve örnek parsel ölçüm kartı olan bir hero ile turuncu CTA butonları içerir. Landing page, firma tanıtım sitesi.">
+
+<meta name="description" content="Yapı Harita: halihazır harita, aplikasyon, ifraz-tevhid, kot-kesit, İHA ile fotogrametri ve hacim hesabı. Arazinizi santimetre hassasiyetinde ölçüyoruz.">
+<meta name="theme-color" content="#0F172A">
+<meta property="og:title" content="Yapı Harita | Harita Mühendisliği ve Ölçüm Hizmetleri">
+<meta property="og:description" content="Halihazır harita, aplikasyon, ifraz-tevhid, İHA ile fotogrametri. Doğru ölçüm, zamanında teslim.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css">
+<style>
+/* ==========================================================
+   Yapı Harita — Tasarım sistemi (UI UX Pro Max)
+   Desen: Trust & Authority + Conversion
+   Stil: Accessible & Ethical · Variance 5 · Motion 4 · Density 4
+   ========================================================== */
+:root{
+  --color-primary:#0F172A;      /* lacivert */
+  --color-primary-2:#1E293B;
+  --color-secondary:#334155;
+  --color-accent:#C2410C;       /* ölçüm turuncusu (CTA, beyaz metinle 5.2:1) */
+  --color-accent-bright:#EA580C;/* yalnızca dekoratif çizgiler */
+  --color-link:#0369A1;
+  --color-background:#F8FAFC;
+  --color-foreground:#020617;
+  --color-card:#FFFFFF;
+  --color-muted:#E8ECF1;
+  --color-muted-foreground:#475569;
+  --color-border:#E2E8F0;
+  --color-ring:#0F172A;
+
+  --font-heading:'Outfit',system-ui,sans-serif;
+  --font-body:'Work Sans',system-ui,sans-serif;
+  --font-mono:'JetBrains Mono',ui-monospace,monospace;
+
+  --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;
+  --space-6:32px;--space-7:48px;--space-8:64px;--space-9:96px;
+  --radius-sm:8px;--radius:14px;--radius-lg:22px;
+  --shadow-sm:0 1px 2px rgba(15,23,42,.06);
+  --shadow:0 10px 30px -12px rgba(15,23,42,.18);
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --max:1180px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font-family:var(--font-body);font-size:17px;line-height:1.65;color:var(--color-foreground);background:var(--color-background);-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:var(--color-link)}
+h1,h2,h3,h4{font-family:var(--font-heading);line-height:1.15;margin:0;letter-spacing:-.02em;color:var(--color-primary)}
+p{margin:0}
+.container{width:100%;max-width:var(--max);margin:0 auto;padding:0 var(--space-5)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+.skip-link{position:absolute;left:var(--space-4);top:-60px;background:var(--color-accent);color:#fff;padding:var(--space-3) var(--space-4);border-radius:var(--radius-sm);z-index:100;font-weight:600;text-decoration:none}
+.skip-link:focus{top:var(--space-4)}
+:focus-visible{outline:3px solid var(--color-accent-bright);outline-offset:3px;border-radius:4px}
+.mono{font-family:var(--font-mono);font-size:.8rem;letter-spacing:.04em}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);min-height:48px;padding:0 var(--space-5);border-radius:999px;font-family:var(--font-heading);font-weight:600;font-size:1rem;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background-color .2s var(--ease),color .2s var(--ease),border-color .2s var(--ease),transform .2s var(--ease)}
+.btn i{font-size:1.2rem}
+.btn-primary{background:var(--color-accent);color:#fff}
+.btn-primary:hover{background:#9A3412}
+.btn-ghost{border-color:rgba(248,250,252,.35);color:#F8FAFC;background:transparent}
+.btn-ghost:hover{border-color:#F8FAFC;background:rgba(248,250,252,.06)}
+.btn-dark{background:var(--color-primary);color:#fff}
+.btn-dark:hover{background:var(--color-secondary)}
+.btn:active{transform:translateY(1px)}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(248,250,252,.88);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color .2s var(--ease)}
+.site-header.scrolled{border-bottom-color:var(--color-border)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:var(--space-5)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--color-primary);font-family:var(--font-heading);font-weight:600;font-size:1.35rem;letter-spacing:-.02em}
+.brand svg{width:38px;height:38px;flex:none}
+.brand .h{color:var(--color-accent);font-weight:400}
+.nav-links{display:flex;gap:var(--space-2);list-style:none;margin:0;padding:0}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 var(--space-3);color:var(--color-secondary);text-decoration:none;font-weight:500;font-size:.95rem;border-radius:var(--radius-sm);transition:color .15s,background-color .15s}
+.nav-links a:hover{color:var(--color-primary);background:var(--color-muted)}
+.nav-cta{display:flex;align-items:center;gap:var(--space-3)}
+.menu-toggle{display:none;width:48px;height:48px;border-radius:var(--radius-sm);border:1px solid var(--color-border);background:var(--color-card);color:var(--color-primary);font-size:1.5rem;cursor:pointer;align-items:center;justify-content:center}
+@media (max-width: 960px){
+  .menu-toggle{display:inline-flex}
+  .nav-cta .btn{display:none}
+  .nav-links{position:fixed;inset:72px 0 auto 0;flex-direction:column;gap:0;background:var(--color-background);border-bottom:1px solid var(--color-border);padding:var(--space-3) var(--space-5) var(--space-5);box-shadow:var(--shadow);transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .2s var(--ease),transform .2s var(--ease),visibility .2s}
+  .nav-links.open{opacity:1;transform:none;visibility:visible}
+  .nav-links a{min-height:52px;font-size:1.05rem;width:100%}
+  .nav-links .mobile-cta{display:block;margin-top:var(--space-3)}
+  .nav-links .mobile-cta a{background:var(--color-accent);color:#fff;justify-content:center;border-radius:999px}
+}
+@media (min-width: 961px){.nav-links .mobile-cta{display:none}}
+
+/* Hero */
+.hero{position:relative;background:var(--color-primary);color:#E2E8F0;overflow:hidden;isolation:isolate}
+.hero-topo{position:absolute;inset:0;z-index:-1;opacity:.55}
+.hero-topo path{fill:none;stroke:#334155;stroke-width:1.1}
+.hero-topo path.major{stroke:#475569;stroke-width:1.6}
+.hero-grid{position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(148,163,184,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.07) 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(180deg,#000 40%,transparent)}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:var(--space-8);align-items:center;padding-block:var(--space-9) calc(var(--space-9) + 8px)}
+.eyebrow{display:inline-flex;align-items:center;gap:var(--space-2);color:#FDBA74;margin-bottom:var(--space-5)}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--color-accent-bright)}
+.hero h1{color:#F8FAFC;font-size:clamp(2.3rem,5.2vw,4rem);font-weight:600;max-width:14ch}
+.hero h1 em{font-style:normal;color:#FDBA74}
+.hero-lead{margin-top:var(--space-5);font-size:1.15rem;color:#CBD5E1;max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:var(--space-3);margin-top:var(--space-6)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:var(--space-5);margin-top:var(--space-7);color:#94A3B8}
+.hero-meta span{display:inline-flex;align-items:center;gap:var(--space-2)}
+.hero-meta i{color:#FDBA74;font-size:1.1rem}
+
+/* Survey card in hero */
+.survey-card{position:relative;background:rgba(15,23,42,.72);border:1px solid #334155;border-radius:var(--radius-lg);padding:var(--space-5);box-shadow:0 30px 60px -20px rgba(0,0,0,.5);backdrop-filter:blur(6px)}
+.survey-card header{display:flex;justify-content:space-between;align-items:center;color:#94A3B8;margin-bottom:var(--space-4)}
+.live{display:inline-flex;align-items:center;gap:6px;color:#86EFAC}
+.live::before{content:"";width:8px;height:8px;border-radius:50%;background:#22C55E;box-shadow:0 0 0 4px rgba(34,197,94,.18)}
+.parcel{background:#0B1222;border:1px solid #1E293B;border-radius:var(--radius);aspect-ratio:4/3;position:relative;overflow:hidden}
+.parcel svg{width:100%;height:100%}
+.readouts{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-3);margin-top:var(--space-4)}
+.readout{background:#0B1222;border:1px solid #1E293B;border-radius:var(--radius-sm);padding:var(--space-3)}
+.readout dt{color:#94A3B8;font-family:var(--font-mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.08em}
+.readout dd{margin:2px 0 0;color:#F8FAFC;font-family:var(--font-heading);font-weight:500}
+
+/* Trust strip */
+.trust{border-bottom:1px solid var(--color-border);background:var(--color-card)}
+.trust-inner{display:flex;align-items:center;gap:var(--space-6);padding-block:var(--space-5);flex-wrap:wrap}
+.trust-label{color:var(--color-muted-foreground);flex:none}
+.trust ul{display:flex;flex-wrap:wrap;gap:var(--space-3) var(--space-6);list-style:none;margin:0;padding:0}
+.trust li{display:inline-flex;align-items:center;gap:var(--space-2);font-family:var(--font-heading);font-weight:500;color:var(--color-secondary)}
+.trust li i{font-size:1.3rem;color:var(--color-accent)}
+
+/* Sections */
+section{padding:var(--space-9) 0}
+.section-head{max-width:720px;margin-bottom:var(--space-7)}
+.section-head .mono{color:var(--color-accent);display:block;margin-bottom:var(--space-3)}
+.section-head h2{font-size:clamp(1.9rem,3.6vw,2.75rem);font-weight:600}
+.section-head p{margin-top:var(--space-4);color:var(--color-muted-foreground);font-size:1.1rem}
+
+/* Services */
+.services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-4)}
+.service{background:var(--color-card);border:1px solid var(--color-border);border-radius:var(--radius);padding:var(--space-5);display:flex;flex-direction:column;gap:var(--space-3);transition:border-color .2s var(--ease),box-shadow .2s var(--ease),transform .2s var(--ease)}
+.service:hover{border-color:#CBD5E1;box-shadow:var(--shadow);transform:translateY(-2px)}
+.service .ico{width:48px;height:48px;border-radius:12px;background:#FFF7ED;color:var(--color-accent);display:grid;place-items:center;font-size:1.6rem}
+.service h3{font-size:1.15rem;font-weight:600}
+.service p{color:var(--color-muted-foreground);font-size:.96rem}
+.service .tag{margin-top:auto;padding-top:var(--space-2);color:var(--color-secondary)}
+
+/* Process */
+.process{background:var(--color-card);border-block:1px solid var(--color-border)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-5);list-style:none;margin:0;padding:0;counter-reset:step}
+.step{position:relative;padding-top:var(--space-6)}
+.step::before{counter-increment:step;content:"0" counter(step);position:absolute;top:0;left:0;font-family:var(--font-mono);font-size:.8rem;color:var(--color-accent);font-weight:500}
+.step::after{content:"";position:absolute;top:8px;left:36px;right:-12px;height:1px;background:repeating-linear-gradient(90deg,#CBD5E1 0 6px,transparent 6px 12px)}
+.step:last-child::after{display:none}
+.step h3{font-size:1.2rem;margin-bottom:var(--space-2)}
+.step p{color:var(--color-muted-foreground);font-size:.97rem}
+
+/* Audience */
+.audience-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-4)}
+.aud{border-radius:var(--radius);padding:var(--space-5);background:var(--color-primary);color:#CBD5E1;display:flex;flex-direction:column;gap:var(--space-3);min-height:220px}
+.aud i{font-size:1.8rem;color:#FDBA74}
+.aud h3{color:#F8FAFC;font-size:1.15rem}
+.aud p{font-size:.95rem}
+
+/* About */
+.about-inner{display:grid;grid-template-columns:.9fr 1.1fr;gap:var(--space-8);align-items:center}
+.about-visual{position:relative;border-radius:var(--radius-lg);background:var(--color-muted);aspect-ratio:1/1;overflow:hidden;border:1px solid var(--color-border)}
+.about-visual svg{width:100%;height:100%}
+.about-badge{position:absolute;left:var(--space-5);bottom:var(--space-5);background:var(--color-card);border-radius:var(--radius);padding:var(--space-4) var(--space-5);box-shadow:var(--shadow);border:1px solid var(--color-border)}
+.about-badge strong{display:block;font-family:var(--font-heading);font-size:1.15rem;color:var(--color-primary)}
+.about-badge span{color:var(--color-muted-foreground);font-size:.9rem}
+.about-text p{color:var(--color-secondary);margin-top:var(--space-4)}
+.values{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4);margin-top:var(--space-6);list-style:none;padding:0}
+.values li{display:flex;gap:var(--space-3);align-items:flex-start}
+.values i{color:var(--color-accent);font-size:1.4rem;flex:none;margin-top:2px}
+.values strong{display:block;font-family:var(--font-heading);color:var(--color-primary)}
+.values span{color:var(--color-muted-foreground);font-size:.94rem}
+
+/* FAQ */
+.faq{background:var(--color-card);border-block:1px solid var(--color-border)}
+.faq-inner{display:grid;grid-template-columns:.8fr 1.2fr;gap:var(--space-8)}
+.faq-list{display:flex;flex-direction:column;gap:var(--space-3)}
+details{border:1px solid var(--color-border);border-radius:var(--radius);background:var(--color-background);transition:border-color .2s}
+details[open]{border-color:#CBD5E1;background:var(--color-card)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:var(--space-4);padding:var(--space-4) var(--space-5);min-height:56px;font-family:var(--font-heading);font-weight:500;font-size:1.05rem;color:var(--color-primary)}
+summary::-webkit-details-marker{display:none}
+summary i{transition:transform .2s var(--ease);color:var(--color-accent);font-size:1.2rem;flex:none}
+details[open] summary i{transform:rotate(45deg)}
+details .answer{padding:0 var(--space-5) var(--space-5);color:var(--color-muted-foreground)}
+
+/* Contact */
+.contact-inner{display:grid;grid-template-columns:.85fr 1.15fr;gap:var(--space-7);align-items:start}
+.contact-info{display:flex;flex-direction:column;gap:var(--space-4);margin-top:var(--space-6)}
+.contact-info a,.contact-info div{display:flex;gap:var(--space-3);align-items:center;text-decoration:none;color:var(--color-primary);min-height:44px}
+.contact-info i{width:44px;height:44px;border-radius:12px;background:var(--color-muted);display:grid;place-items:center;font-size:1.3rem;color:var(--color-accent);flex:none}
+.contact-info small{display:block;color:var(--color-muted-foreground);font-size:.82rem}
+.contact-info strong{font-weight:500}
+.form-card{background:var(--color-card);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:var(--space-6);box-shadow:var(--shadow)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4)}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1/-1}
+label{font-weight:500;font-size:.93rem;color:var(--color-primary)}
+label .opt{color:var(--color-muted-foreground);font-weight:400}
+input,select,textarea{font:inherit;font-size:1rem;color:var(--color-foreground);background:var(--color-background);border:1.5px solid #CBD5E1;border-radius:10px;padding:12px 14px;min-height:48px;transition:border-color .15s,box-shadow .15s}
+textarea{min-height:120px;resize:vertical}
+input:hover,select:hover,textarea:hover{border-color:#94A3B8}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:none;border-color:var(--color-primary);box-shadow:0 0 0 3px rgba(234,88,12,.35)}
+.field-error{color:#B91C1C;font-size:.85rem;min-height:1em}
+[aria-invalid="true"]{border-color:#DC2626}
+.form-actions{display:flex;flex-wrap:wrap;gap:var(--space-3);margin-top:var(--space-5);align-items:center}
+.form-note{color:var(--color-muted-foreground);font-size:.86rem;margin-top:var(--space-4)}
+.form-status{margin-top:var(--space-3);font-weight:500;color:#15803D}
+
+/* Footer */
+.site-footer{background:var(--color-primary);color:#94A3B8;padding:var(--space-7) 0 var(--space-5)}
+.footer-top{display:flex;justify-content:space-between;gap:var(--space-6);flex-wrap:wrap;padding-bottom:var(--space-6);border-bottom:1px solid #1E293B}
+.site-footer .brand{color:#F8FAFC}
+.site-footer .brand .h{color:#FDBA74}
+.site-footer p{max-width:40ch;margin-top:var(--space-3);font-size:.95rem}
+.footer-links{display:flex;flex-wrap:wrap;gap:var(--space-2) var(--space-5);list-style:none;margin:0;padding:0}
+.footer-links a{color:#CBD5E1;text-decoration:none;display:inline-flex;min-height:44px;align-items:center}
+.footer-links a:hover{color:#fff}
+.footer-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:var(--space-3);padding-top:var(--space-5);font-size:.88rem}
+
+/* Floating call (mobile) */
+.fab{position:fixed;right:var(--space-4);bottom:var(--space-4);z-index:40;display:none;width:56px;height:56px;border-radius:50%;background:var(--color-accent);color:#fff;place-items:center;font-size:1.6rem;box-shadow:var(--shadow);text-decoration:none}
+@media (max-width:640px){.fab{display:grid}}
+
+/* Reveal motion (skill: Stagger List, standard) */
+.reveal{opacity:0;transform:translateY(16px) scale(.98);transition:opacity .45s var(--ease),transform .45s var(--ease);transition-delay:calc(var(--i,0) * 60ms)}
+.reveal.in{opacity:1;transform:none}
+.topo-anim{animation:drift 40s linear infinite alternate}
+@keyframes drift{to{transform:translate(-40px,-20px)}}
+.scan{animation:scan 4.5s ease-in-out infinite}
+@keyframes scan{0%,100%{transform:translateX(0)}50%{transform:translateX(260px)}}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .topo-anim,.scan{animation:none}
+  *{transition-duration:0s!important}
+}
+
+/* Responsive */
+@media (max-width:1080px){
+  .services-grid,.audience-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr);row-gap:var(--space-7)}
+  .step:nth-child(2)::after{display:none}
+}
+@media (max-width:900px){
+  .hero-inner,.about-inner,.faq-inner,.contact-inner{grid-template-columns:1fr}
+  .hero-inner{gap:var(--space-7);padding-block:var(--space-8)}
+  .about-visual{max-width:520px}
+  .about-inner,.faq-inner,.contact-inner{gap:var(--space-6)}
+  .faq-inner .section-head{margin-bottom:0}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  section{padding:var(--space-8) 0}
+  .services-grid,.audience-grid,.steps,.form-grid,.values{grid-template-columns:1fr}
+  .step::after{display:none}
+  .readouts{grid-template-columns:1fr 1fr}
+  .form-card{padding:var(--space-5)}
+  .trust-inner{gap:var(--space-3)}
+  .hero-actions .btn{flex:1 1 100%}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">İçeriğe geç</a>
+
+<header class="site-header" id="top">
+  <div class="container nav">
+    <a class="brand" href="#top" aria-label="Yapı Harita ana sayfa">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 L44 40 H4 Z" fill="none" stroke="#0F172A" stroke-width="3.2" stroke-linejoin="round"/><circle cx="24" cy="28" r="6.5" fill="none" stroke="#EA580C" stroke-width="3.2"/><path d="M24 17v22M13 28h22" stroke="#EA580C" stroke-width="2.2" stroke-linecap="round"/></svg>
+      <span>yapı<span class="h">harita</span></span>
+    </a>
+    <nav aria-label="Ana menü">
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hizmetler">Hizmetler</a></li>
+        <li><a href="#surec">Süreç</a></li>
+        <li><a href="#hakkimizda">Hakkımızda</a></li>
+        <li><a href="#sss">SSS</a></li>
+        <li><a href="#iletisim">İletişim</a></li>
+        <li class="mobile-cta"><a href="#iletisim">Teklif Al</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-primary" href="#iletisim"><i class="ph ph-paper-plane-tilt" aria-hidden="true"></i>Teklif Al</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menüyü aç"><i class="ph ph-list" aria-hidden="true"></i></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="hero-title" style="padding:0">
+  <div class="hero-grid" aria-hidden="true"></div>
+  <svg class="hero-topo" viewBox="0 0 1440 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g class="topo-anim">
+      <path class="major" d="M-40 520 C 180 430, 320 600, 560 520 S 900 380, 1120 470 S 1400 560, 1520 500"/>
+      <path d="M-40 560 C 200 470, 330 640, 580 560 S 920 420, 1140 510 S 1400 600, 1520 540"/>
+      <path d="M-40 600 C 210 510, 350 680, 600 600 S 940 460, 1160 550 S 1410 640, 1520 580"/>
+      <path d="M-40 480 C 170 390, 300 560, 540 480 S 880 340, 1100 430 S 1390 520, 1520 460"/>
+      <path d="M-40 440 C 160 350, 290 520, 520 440 S 860 300, 1080 390 S 1380 480, 1520 420"/>
+      <path class="major" d="M-40 400 C 150 310, 280 480, 500 400 S 840 260, 1060 350 S 1370 440, 1520 380"/>
+      <path d="M980 170 C 1060 120, 1180 130, 1220 190 S 1180 300, 1080 290 S 940 230, 980 170Z"/>
+      <path d="M1010 185 C 1070 150, 1160 160, 1185 200 S 1150 270, 1080 262 S 985 230, 1010 185Z"/>
+      <path class="major" d="M1045 200 C 1085 180, 1140 188, 1150 212 S 1120 245, 1085 240 S 1030 222, 1045 200Z"/>
+      <path d="M940 150 C 1040 80, 1220 90, 1270 180 S 1220 340, 1080 330 S 880 260, 940 150Z"/>
+      <path d="M-40 640 C 220 550, 370 720, 620 640 S 960 500, 1180 590 S 1420 680, 1520 620"/>
+    </g>
+  </svg>
+  <div class="container hero-inner">
+    <div>
+      <p class="eyebrow mono">HARİTA · KADASTRO · ÖLÇÜM</p>
+      <h1 id="hero-title">Arazinizi <em>doğru ölçer,</em> projenizi sağlam zemine oturturuz.</h1>
+      <p class="hero-lead">Halihazır haritadan aplikasyona, ifraz-tevhidden İHA ile fotogrametriye kadar tüm ölçüm işlerinizi tek elden, anlaşılır bir süreçle ve zamanında teslim ediyoruz.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#iletisim"><i class="ph ph-paper-plane-tilt" aria-hidden="true"></i>Ücretsiz Ön Görüşme</a>
+        <a class="btn btn-ghost" href="#hizmetler">Hizmetleri İncele<i class="ph ph-arrow-down" aria-hidden="true"></i></a>
+      </div>
+      <div class="hero-meta">
+        <span><i class="ph ph-crosshair" aria-hidden="true"></i>Santimetre düzeyinde hassasiyet</span>
+        <span><i class="ph ph-clock" aria-hidden="true"></i>Planlı ve hızlı teslim</span>
+        <span><i class="ph ph-seal-check" aria-hidden="true"></i>Mevzuata uygun çıktı</span>
+      </div>
+    </div>
+
+    <aside class="survey-card" aria-label="Örnek ölçüm özeti">
+      <header>
+        <span class="mono">PARSEL ÖLÇÜMÜ · ÖRNEK</span>
+        <span class="live mono">GNSS FIX</span>
+      </header>
+      <div class="parcel">
+        <svg viewBox="0 0 400 300" aria-hidden="true">
+          <defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#1E293B" stroke-width="1"/></pattern></defs>
+          <rect width="400" height="300" fill="url(#g)"/>
+          <path d="M70 220 C 120 200, 160 240, 220 215 S 320 190, 360 210" fill="none" stroke="#334155"/>
+          <path d="M40 160 C 110 140, 170 180, 230 155 S 330 130, 380 150" fill="none" stroke="#334155"/>
+          <polygon points="95,70 300,52 330,230 120,250" fill="rgba(234,88,12,.12)" stroke="#EA580C" stroke-width="2"/>
+          <path d="M150 60 L170 245" stroke="#FDBA74" stroke-width="1.5" stroke-dasharray="6 5"/>
+          <g fill="#0B1222" stroke="#F8FAFC" stroke-width="2">
+            <circle cx="95" cy="70" r="5"/><circle cx="300" cy="52" r="5"/><circle cx="330" cy="230" r="5"/><circle cx="120" cy="250" r="5"/>
+          </g>
+          <g font-family="JetBrains Mono, monospace" font-size="11" fill="#94A3B8">
+            <text x="60" y="60">P1</text><text x="306" y="44">P2</text><text x="338" y="246">P3</text><text x="96" y="272">P4</text>
+            <text x="200" y="150" fill="#FDBA74">Ada 128 / Parsel 7</text>
+          </g>
+          <rect class="scan" x="60" y="40" width="2" height="230" fill="#22C55E" opacity=".55"/>
+        </svg>
+      </div>
+      <dl class="readouts">
+        <div class="readout"><dt>Yöntem</dt><dd>GNSS RTK</dd></div>
+        <div class="readout"><dt>Referans</dt><dd>TUSAGA-Aktif</dd></div>
+        <div class="readout"><dt>Koordinat</dt><dd>ITRF96 · 3°</dd></div>
+        <div class="readout"><dt>Çıktı</dt><dd>NCZ · DWG · PDF</dd></div>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<!-- TRUST / TECHNOLOGY -->
+<div class="trust" aria-label="Kullandığımız teknolojiler">
+  <div class="container trust-inner">
+    <span class="trust-label mono">EKİPMAN &amp; YAZILIM</span>
+    <ul>
+      <li><i class="ph ph-broadcast" aria-hidden="true"></i>GNSS / RTK</li>
+      <li><i class="ph ph-crosshair-simple" aria-hidden="true"></i>Total Station</li>
+      <li><i class="ph ph-drone" aria-hidden="true"></i>İHA Fotogrametri</li>
+      <li><i class="ph ph-polygon" aria-hidden="true"></i>NetCAD</li>
+      <li><i class="ph ph-compass-tool" aria-hidden="true"></i>AutoCAD Civil 3D</li>
+    </ul>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="hizmetler" aria-labelledby="hizmetler-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="mono">01 · HİZMETLER</span>
+      <h2 id="hizmetler-title">Arsadan yapıya, her aşamada doğru ölçüm</h2>
+      <p>Bireysel arsa sahiplerinden müteahhitlere kadar, ihtiyacınız olan harita ve ölçüm işini netleştirip uçtan uca yürütüyoruz.</p>
+    </div>
+    <div class="services-grid">
+      <article class="service reveal" style="--i:0">
+        <div class="ico"><i class="ph ph-map-trifold" aria-hidden="true"></i></div>
+        <h3>Halihazır Harita</h3>
+        <p>Proje ve ruhsat süreçleri için arazinin mevcut durumunu, yapılarını ve kotlarını gösteren güncel harita.</p>
+        <span class="tag mono">RUHSAT · PROJE</span>
+      </article>
+      <article class="service reveal" style="--i:1">
+        <div class="ico"><i class="ph ph-map-pin-area" aria-hidden="true"></i></div>
+        <h3>Parsel Aplikasyonu</h3>
+        <p>Tapudaki parsel köşelerinin araziye işaretlenmesi; sınır anlaşmazlıklarında ve alım-satım öncesinde netlik.</p>
+        <span class="tag mono">SINIR · KÖŞE TESPİTİ</span>
+      </article>
+      <article class="service reveal" style="--i:2">
+        <div class="ico"><i class="ph ph-buildings" aria-hidden="true"></i></div>
+        <h3>Yapı Aplikasyonu</h3>
+        <p>Onaylı vaziyet planına göre temel ve akslarının araziye hatasız aktarılması, inşaat süresince kontrol ölçümleri.</p>
+        <span class="tag mono">TEMEL · AKS</span>
+      </article>
+      <article class="service reveal" style="--i:3">
+        <div class="ico"><i class="ph ph-squares-four" aria-hidden="true"></i></div>
+        <h3>İfraz &amp; Tevhid</h3>
+        <p>Parsel bölme ve birleştirme işlemlerinin teknik dosyalarının hazırlanması ve süreç takibi.</p>
+        <span class="tag mono">BÖLME · BİRLEŞTİRME</span>
+      </article>
+      <article class="service reveal" style="--i:4">
+        <div class="ico"><i class="ph ph-chart-line-up" aria-hidden="true"></i></div>
+        <h3>Kot-Kesit &amp; Röperli Kroki</h3>
+        <p>Belediye başvuruları için kot-kesit, röperli kroki ve zemin tespit tutanağına esas ölçümler.</p>
+        <span class="tag mono">BELEDİYE</span>
+      </article>
+      <article class="service reveal" style="--i:5">
+        <div class="ico"><i class="ph ph-drone" aria-hidden="true"></i></div>
+        <h3>İHA ile Fotogrametri</h3>
+        <p>Drone uçuşuyla ortofoto, sayısal yüzey modeli ve geniş alanlarda hızlı, yüksek çözünürlüklü harita üretimi.</p>
+        <span class="tag mono">ORTOFOTO · DSM</span>
+      </article>
+      <article class="service reveal" style="--i:6">
+        <div class="ico"><i class="ph ph-cube" aria-hidden="true"></i></div>
+        <h3>Hacim &amp; Kazı-Dolgu</h3>
+        <p>Hafriyat, stok sahası ve dolgu alanlarında hacim hesabı; hakediş ve maliyet kontrolü için raporlama.</p>
+        <span class="tag mono">HAKEDİŞ · RAPOR</span>
+      </article>
+      <article class="service reveal" style="--i:7">
+        <div class="ico"><i class="ph ph-path" aria-hidden="true"></i></div>
+        <h3>İmar &amp; Yol Projeleri</h3>
+        <p>Parselasyon, yola terk-ihdas ve altyapı projeleri için ölçüm, hesap ve çizim desteği.</p>
+        <span class="tag mono">PARSELASYON · YOL</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="surec" class="process" aria-labelledby="surec-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="mono">02 · SÜREÇ</span>
+      <h2 id="surec-title">Dört adımda, sürprizsiz bir süreç</h2>
+      <p>İşe başlamadan önce kapsamı, süreyi ve ücreti netleştiriyoruz. Her adımda ne olacağını bilirsiniz.</p>
+    </div>
+    <ol class="steps">
+      <li class="step reveal" style="--i:0"><h3>Ön görüşme</h3><p>Tapu ve ada-parsel bilgilerinizle ihtiyacı belirliyor, yazılı teklif ve takvim sunuyoruz.</p></li>
+      <li class="step reveal" style="--i:1"><h3>Arazi ölçümü</h3><p>GNSS, total station veya İHA ile sahada ölçüm yapıyor, noktaları kayıt altına alıyoruz.</p></li>
+      <li class="step reveal" style="--i:2"><h3>Ofis çalışması</h3><p>Verileri işleyip hesap, çizim ve raporları mevzuata uygun şekilde hazırlıyoruz.</p></li>
+      <li class="step reveal" style="--i:3"><h3>Teslim &amp; takip</h3><p>Çıktıları dijital ve basılı teslim ediyor, gerekiyorsa kurum onay sürecini takip ediyoruz.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- AUDIENCE -->
+<section aria-labelledby="kimler-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="mono">03 · KİMLERLE ÇALIŞIYORUZ</span>
+      <h2 id="kimler-title">Her ölçekte iş için doğru çözüm</h2>
+    </div>
+    <div class="audience-grid">
+      <div class="aud reveal" style="--i:0"><i class="ph ph-house-line" aria-hidden="true"></i><h3>Arsa &amp; mülk sahipleri</h3><p>Sınır tespiti, alım-satım öncesi kontrol, ev yapımı için ilk adımlar.</p></div>
+      <div class="aud reveal" style="--i:1"><i class="ph ph-hard-hat" aria-hidden="true"></i><h3>Müteahhit &amp; yapı firmaları</h3><p>Aplikasyon, kontrol ölçümleri, hacim ve hakediş hesapları.</p></div>
+      <div class="aud reveal" style="--i:2"><i class="ph ph-pencil-ruler" aria-hidden="true"></i><h3>Mimarlık &amp; mühendislik ofisleri</h3><p>Projeye altlık halihazır harita, kot ve kesit verileri.</p></div>
+      <div class="aud reveal" style="--i:3"><i class="ph ph-bank" aria-hidden="true"></i><h3>Kamu &amp; kurumsal projeler</h3><p>Geniş alan haritalama, İHA ile hızlı veri toplama ve raporlama.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="hakkimizda" aria-labelledby="hakkimizda-title" style="padding-top:0">
+  <div class="container about-inner">
+    <div class="about-visual reveal" aria-hidden="true">
+      <svg viewBox="0 0 500 500">
+        <rect width="500" height="500" fill="#E8ECF1"/>
+        <g fill="none" stroke="#CBD5E1" stroke-width="1.4">
+          <path d="M250 70 C 370 60, 450 170, 430 260 S 330 430, 230 420 S 60 330, 80 220 S 150 80, 250 70Z"/>
+          <path d="M250 110 C 345 102, 410 185, 395 258 S 315 390, 235 382 S 105 310, 120 225 S 175 118, 250 110Z"/>
+          <path d="M250 150 C 320 145, 370 200, 360 255 S 300 350, 240 345 S 145 295, 158 230 S 198 155, 250 150Z"/>
+          <path stroke="#94A3B8" d="M250 190 C 295 187, 330 222, 323 255 S 285 312, 245 308 S 185 280, 195 238 S 220 192, 250 190Z"/>
+          <path d="M250 225 C 275 224, 292 240, 288 257 S 268 280, 248 278 S 220 266, 225 245 S 236 226, 250 225Z"/>
+        </g>
+        <g stroke="#0F172A" stroke-width="3" fill="none" stroke-linecap="round">
+          <path d="M250 262 L210 400 M250 262 L250 410 M250 262 L292 400"/>
+        </g>
+        <rect x="222" y="228" width="56" height="34" rx="6" fill="#0F172A"/>
+        <circle cx="270" cy="245" r="9" fill="#EA580C"/>
+        <path d="M120 470 H380" stroke="#94A3B8" stroke-dasharray="6 6"/>
+      </svg>
+      <div class="about-badge">
+        <strong>Gülce</strong>
+        <span>Kurucu · Harita Mühendisi</span>
+      </div>
+    </div>
+    <div class="about-text reveal" style="--i:1">
+      <div class="section-head" style="margin-bottom:0">
+        <span class="mono">04 · HAKKIMIZDA</span>
+        <h2 id="hakkimizda-title">Ölçüye dayalı, güvene dayalı</h2>
+      </div>
+      <p>Yapı Harita, harita mühendisi Gülce tarafından; arazi sahiplerinin, yapı firmalarının ve proje ofislerinin ihtiyaç duyduğu ölçüm işlerini doğru, şeffaf ve zamanında yapmak için kuruldu.</p>
+      <p>Her işi; sahada titiz bir ölçüm, ofiste dikkatli bir kontrol ve size anlaşılır bir dille yapılan bilgilendirme ile tamamlıyoruz. Teknik terimlerin arasında kaybolmadan, işinizin hangi aşamada olduğunu her zaman bilirsiniz.</p>
+      <ul class="values">
+        <li><i class="ph ph-target" aria-hidden="true"></i><div><strong>Hassasiyet</strong><span>Her ölçüm çift kontrolden geçer.</span></div></li>
+        <li><i class="ph ph-eye" aria-hidden="true"></i><div><strong>Şeffaflık</strong><span>Kapsam ve ücret önceden yazılı.</span></div></li>
+        <li><i class="ph ph-timer" aria-hidden="true"></i><div><strong>Zamanında teslim</strong><span>Söz verilen tarihte, eksiksiz.</span></div></li>
+        <li><i class="ph ph-chats-circle" aria-hidden="true"></i><div><strong>Ulaşılabilirlik</strong><span>Sorularınıza hızlı dönüş.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="sss" class="faq" aria-labelledby="sss-title">
+  <div class="container faq-inner">
+    <div class="section-head reveal">
+      <span class="mono">05 · SIK SORULANLAR</span>
+      <h2 id="sss-title">Aklınıza takılanlar</h2>
+      <p>Burada cevabını bulamadığınız bir soru varsa bize yazın, aynı gün içinde dönelim.</p>
+      <a class="btn btn-dark" href="#iletisim" style="margin-top:24px">Soru Sor<i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+    </div>
+    <div class="faq-list reveal" style="--i:1">
+      <details>
+        <summary>Aplikasyon nedir, ne zaman gerekir?<i class="ph ph-plus" aria-hidden="true"></i></summary>
+        <div class="answer">Aplikasyon, tapudaki parsel sınırlarının ya da onaylı projedeki yapı konumunun araziye işaretlenmesidir. Arsa alım-satımında, komşu sınır anlaşmazlıklarında ve inşaata başlarken gereklidir.</div>
+      </details>
+      <details>
+        <summary>Başvuru için hangi bilgiler gerekiyor?<i class="ph ph-plus" aria-hidden="true"></i></summary>
+        <div class="answer">Genellikle tapu fotokopisi veya ada-parsel bilgisi, malik kimlik bilgisi ve işin amacı yeterlidir. Belediye işlerinde ek belgeler gerekiyorsa ön görüşmede listeyi birlikte çıkarırız.</div>
+      </details>
+      <details>
+        <summary>Ölçüm ve teslim ne kadar sürer?<i class="ph ph-plus" aria-hidden="true"></i></summary>
+        <div class="answer">Süre; işin türüne, arazinin büyüklüğüne ve kurum onayı gerekip gerekmediğine göre değişir. Ön görüşmede size net bir takvim veririz.</div>
+      </details>
+      <details>
+        <summary>Ücret neye göre belirlenir?<i class="ph ph-plus" aria-hidden="true"></i></summary>
+        <div class="answer">Ücret; hizmet türü, alanın büyüklüğü, konumu ve teslim edilecek çıktılara göre belirlenir. İşe başlamadan önce yazılı teklif sunarız, sürpriz maliyet çıkmaz.</div>
+      </details>
+      <details>
+        <summary>Çıktıları hangi formatlarda teslim ediyorsunuz?<i class="ph ph-plus" aria-hidden="true"></i></summary>
+        <div class="answer">İhtiyaca göre NCZ (NetCAD), DWG/DXF (AutoCAD), PDF ve basılı pafta olarak teslim ederiz. İHA çalışmalarında ortofoto ve yüzey modeli de verilir.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="iletisim" aria-labelledby="iletisim-title">
+  <div class="container contact-inner">
+    <div class="reveal">
+      <div class="section-head" style="margin-bottom:0">
+        <span class="mono">06 · İLETİŞİM</span>
+        <h2 id="iletisim-title">Projenizi anlatın, size teklif hazırlayalım</h2>
+        <p>Formu doldurun ya da doğrudan arayın. Ön görüşme ücretsizdir.</p>
+      </div>
+      <div class="contact-info">
+        <!-- TODO: Gerçek iletişim bilgilerini girin -->
+        <a href="tel:+905000000000"><i class="ph ph-phone" aria-hidden="true"></i><span><small>Telefon</small><strong>+90 5XX XXX XX XX</strong></span></a>
+        <a href="https://wa.me/905000000000" target="_blank" rel="noopener"><i class="ph ph-whatsapp-logo" aria-hidden="true"></i><span><small>WhatsApp</small><strong>Mesaj gönderin</strong></span></a>
+        <a href="mailto:info@yapiharita.com"><i class="ph ph-envelope-simple" aria-hidden="true"></i><span><small>E-posta</small><strong>info@yapiharita.com</strong></span></a>
+        <div><i class="ph ph-map-pin" aria-hidden="true"></i><span><small>Adres</small><strong>Adres bilgisi eklenecek</strong></span></div>
+      </div>
+    </div>
+
+    <div class="form-card reveal" style="--i:1">
+      <form id="quote-form" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="f-name">Ad Soyad</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+            <span class="field-error" id="e-name" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="f-phone">Telefon</label>
+            <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="e-phone">
+            <span class="field-error" id="e-phone" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="f-service">Hizmet</label>
+            <select id="f-service" name="service">
+              <option>Halihazır Harita</option>
+              <option>Parsel Aplikasyonu</option>
+              <option>Yapı Aplikasyonu</option>
+              <option>İfraz &amp; Tevhid</option>
+              <option>Kot-Kesit &amp; Röperli Kroki</option>
+              <option>İHA ile Fotogrametri</option>
+              <option>Hacim &amp; Kazı-Dolgu</option>
+              <option>İmar &amp; Yol Projeleri</option>
+              <option>Emin değilim / Diğer</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-loc">İl / İlçe, Ada-Parsel <span class="opt">(isteğe bağlı)</span></label>
+            <input id="f-loc" name="location" type="text">
+          </div>
+          <div class="field full">
+            <label for="f-msg">Kısaca işiniz <span class="opt">(isteğe bağlı)</span></label>
+            <textarea id="f-msg" name="message"></textarea>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-primary" type="submit" data-channel="whatsapp"><i class="ph ph-whatsapp-logo" aria-hidden="true"></i>WhatsApp ile Gönder</button>
+          <button class="btn btn-dark" type="submit" data-channel="email"><i class="ph ph-envelope-simple" aria-hidden="true"></i>E-posta ile Gönder</button>
+        </div>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        <p class="form-note">Bilgileriniz yalnızca teklif hazırlamak için kullanılır.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <a class="brand" href="#top" aria-label="Yapı Harita başa dön">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 L44 40 H4 Z" fill="none" stroke="#F8FAFC" stroke-width="3.2" stroke-linejoin="round"/><circle cx="24" cy="28" r="6.5" fill="none" stroke="#EA580C" stroke-width="3.2"/><path d="M24 17v22M13 28h22" stroke="#EA580C" stroke-width="2.2" stroke-linecap="round"/></svg>
+          <span>yapı<span class="h">harita</span></span>
+        </a>
+        <p>Harita mühendisliği ve ölçüm hizmetleri. Doğru ölçüm, zamanında teslim.</p>
+      </div>
+      <nav aria-label="Alt menü">
+        <ul class="footer-links">
+          <li><a href="#hizmetler">Hizmetler</a></li>
+          <li><a href="#surec">Süreç</a></li>
+          <li><a href="#hakkimizda">Hakkımızda</a></li>
+          <li><a href="#sss">SSS</a></li>
+          <li><a href="#iletisim">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Yapı Harita. Tüm hakları saklıdır.</span>
+      <span class="mono">±0.02 m · ITRF96</span>
+    </div>
+  </div>
+</footer>
+
+<a class="fab" href="tel:+905000000000" aria-label="Hemen arayın"><i class="ph ph-phone" aria-hidden="true"></i></a>
+
+<script>
+(function(){
+  // ---- İletişim ayarları (gerçek bilgilerle değiştirin) ----
+  var CONTACT = { whatsapp: '905000000000', email: 'info@yapiharita.com' };
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Header border on scroll
+  var header = document.querySelector('.site-header');
+  var onScroll = function(){ header.classList.toggle('scrolled', window.scrollY > 8); };
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  // Mobile menu
+  var toggle = document.querySelector('.menu-toggle');
+  var links = document.getElementById('nav-links');
+  function setMenu(open){
+    links.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.setAttribute('aria-label', open ? 'Menüyü kapat' : 'Menüyü aç');
+    toggle.innerHTML = open ? '<i class="ph ph-x" aria-hidden="true"></i>' : '<i class="ph ph-list" aria-hidden="true"></i>';
+  }
+  toggle.addEventListener('click', function(){ setMenu(!links.classList.contains('open')); });
+  links.addEventListener('click', function(e){ if(e.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && links.classList.contains('open')){ setMenu(false); toggle.focus(); } });
+
+  // Reveal on scroll (respects reduced motion via CSS)
+  var els = document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    els.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, {rootMargin:'0px 0px -8% 0px', threshold:.08});
+    els.forEach(function(el){ io.observe(el); });
+  }
+
+  // Quote form → WhatsApp / e-posta
+  var form = document.getElementById('quote-form');
+  var status = document.getElementById('form-status');
+  function setError(id, msg){
+    var input = document.getElementById('f-' + id), err = document.getElementById('e-' + id);
+    err.textContent = msg || '';
+    if(msg) input.setAttribute('aria-invalid','true'); else input.removeAttribute('aria-invalid');
+    return !msg;
+  }
+  ['name','phone'].forEach(function(id){
+    document.getElementById('f-' + id).addEventListener('blur', function(){ validate(id); });
+  });
+  function validate(id){
+    var v = document.getElementById('f-' + id).value.trim();
+    if(id === 'name') return setError('name', v.length < 2 ? 'Lütfen adınızı yazın.' : '');
+    if(id === 'phone') return setError('phone', v.replace(/\D/g,'').length < 10 ? 'Geçerli bir telefon numarası yazın (ör. 05XX XXX XX XX).' : '');
+  }
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var okName = validate('name'), okPhone = validate('phone');
+    if(!okName || !okPhone){
+      (okName ? document.getElementById('f-phone') : document.getElementById('f-name')).focus();
+      status.textContent = '';
+      return;
+    }
+    var d = new FormData(form);
+    var text = 'Merhaba Yapı Harita, teklif almak istiyorum.\n' +
+      'Ad Soyad: ' + d.get('name') + '\n' +
+      'Telefon: ' + d.get('phone') + '\n' +
+      'Hizmet: ' + d.get('service') + '\n' +
+      (d.get('location') ? 'Konum: ' + d.get('location') + '\n' : '') +
+      (d.get('message') ? 'Not: ' + d.get('message') : '');
+    var channel = (e.submitter && e.submitter.dataset.channel) || 'whatsapp';
+    var url = channel === 'email'
+      ? 'mailto:' + CONTACT.email + '?subject=' + encodeURIComponent('Teklif talebi - ' + d.get('service')) + '&body=' + encodeURIComponent(text)
+      : 'https://wa.me/' + CONTACT.whatsapp + '?text=' + encodeURIComponent(text);
+    window.open(url, '_blank', 'noopener');
+    status.textContent = 'Mesajınız hazırlandı. Açılan pencereden göndermeyi tamamlayın.';
+  });
+})();
+</script>
+</body>
+</html>
